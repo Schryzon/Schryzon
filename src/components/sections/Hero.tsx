@@ -37,12 +37,9 @@ export default function Hero({ data }: HeroProps) {
                         </motion.div>
                     )}
 
-                    <motion.h1
-                        className="hero-name"
-                        {...make_anim(1)}
-                    >
+                    <h1 className="hero-name">
                         {data.name}
-                    </motion.h1>
+                    </h1>
 
                     <motion.div
                         className="hero-handle"
@@ -115,6 +112,10 @@ export default function Hero({ data }: HeroProps) {
                             src={data.avatar_url}
                             alt={`${data.name} avatar`}
                             className="hero-avatar-img"
+                            width={220}
+                            height={220}
+                            fetchPriority="high"
+                            decoding="async"
                         />
                         <div className="hero-avatar-glow" />
                     </div>
