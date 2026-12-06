@@ -111,7 +111,10 @@ function seo_snapshot_plugin(): Plugin {
         name: 'seo-snapshot-plugin',
         apply: 'build',
         transformIndexHtml(html: string): string {
-            return html.replace('<!--SEO_SNAPSHOT-->', build_seo_snapshot_html())
+            const build_iso_utc = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
+            return html
+                .replace('<!--SEO_SNAPSHOT-->', build_seo_snapshot_html())
+                .replace(/"dateModified":\s*"[^"]+"/, `"dateModified": "${build_iso_utc}"`)
         },
     }
 }
