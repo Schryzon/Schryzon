@@ -24,7 +24,7 @@
 
   <!-- Right column: editorial colophon panel -->
   <rect x="596" y="28" width="218" height="120" rx="6" fill="#EFEBF9" stroke="#DDD6EC" stroke-width="1"/>
-  <text class="sans" x="614" y="56" font-size="18" font-weight="700" fill="#6d28d9" letter-spacing="1">&#x30B7;&#x30E5;&#x30E9;&#x30A4;&#x30BE;&#x30F3;</text>
+  <text class="sans" x="614" y="56" font-size="18" font-weight="700" fill="#6d28d9" letter-spacing="1">&#x30B7;&#x30E9;&#x30A3;&#x30BE;&#x30F3;</text>
   <line x1="614" y1="68" x2="796" y2="68" stroke="#DDD6EC" stroke-width="1"/>
   <text class="mono" x="614" y="88" font-size="11.5" fill="#181825">Mataram, Indonesia</text>
   <text class="mono" x="614" y="108" font-size="11.5" fill="#4c4f69">Building since 2021</text>

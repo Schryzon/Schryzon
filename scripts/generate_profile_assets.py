@@ -99,7 +99,7 @@ class Profile_Banner_Generator:
 
   <!-- Right column: editorial colophon panel -->
   <rect x="596" y="28" width="218" height="120" rx="6" fill="{theme['colophon_bg']}" stroke="{theme['surface_border']}" stroke-width="1"/>
-  <text class="sans" x="614" y="56" font-size="18" font-weight="700" fill="{theme['accent']}" letter-spacing="1">&#x30B7;&#x30E5;&#x30E9;&#x30A4;&#x30BE;&#x30F3;</text>
+  <text class="sans" x="614" y="56" font-size="18" font-weight="700" fill="{theme['accent']}" letter-spacing="1">&#x30B7;&#x30E9;&#x30A3;&#x30BE;&#x30F3;</text>
   <line x1="614" y1="68" x2="796" y2="68" stroke="{theme['rule_muted']}" stroke-width="1"/>
   <text class="mono" x="614" y="88" font-size="11.5" fill="{theme['text_primary']}">Mataram, Indonesia</text>
   <text class="mono" x="614" y="108" font-size="11.5" fill="{theme['text_secondary']}">Building since 2021</text>
