@@ -77,7 +77,7 @@ When I'm not untangling server configs, optimizing SQL queries, or maintaining o
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Schryzon/pktforge">
-    <img src="./profile/pin-pktforge.svg" alt="Schryzon/pktforge - Packet Tracer 7 file decoder" width="400" height="120" />
+    <img src="./profile/pin-pktforge.svg" alt="Schryzon/pktforge - Packet Tracer 7 file decoder" width="400" height="140" />
   </a>
 </div>
 
@@ -90,7 +90,7 @@ When I'm not untangling server configs, optimizing SQL queries, or maintaining o
 ## 『 Activity & Stats 』
 
 <div align="center">
-  <img src="https://schryzon-github-profile-trophy.vercel.app/?username=Schryzon&theme=tokyonight&no-bg=true&no-frame=true&margin-w=12&margin-h=12&row=1&column=7" alt="Schryzon GitHub Trophies" />
+  <img src="https://schryzon-github-profile-trophy.vercel.app/?username=Schryzon&theme=tokyonight&no-bg=true&no-frame=true&margin-w=12&margin-h=12&row=1&column=7" alt="Schryzon GitHub Trophies" width="842" height="110" />
 </div>
 
 <br/>
@@ -104,7 +104,7 @@ When I'm not untangling server configs, optimizing SQL queries, or maintaining o
 <br/>
 
 <div align="center">
-  <img src="./profile/top-langs.svg" alt="Schryzon Most Used Languages" width="467" />
+  <img src="./profile/top-langs.svg" alt="Schryzon Most Used Languages" width="467" height="190" />
 </div>
 
 <br/>
@@ -113,7 +113,7 @@ When I'm not untangling server configs, optimizing SQL queries, or maintaining o
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg" />
-    <img src="./profile/snake-dark.svg" alt="Schryzon GitHub Contribution Snake" />
+    <img src="./profile/snake-dark.svg" alt="Schryzon GitHub Contribution Snake" width="880" height="192" />
   </picture>
 </div>
 

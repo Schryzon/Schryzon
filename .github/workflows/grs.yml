@@ -97,14 +97,14 @@ jobs:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
                   BACKGROUND: "1E1E2E"
                   HIDE_BORDER: "true"
-                  STROKE: "313244"
-                  RING: "b27ae4"
-                  FIRE: "b27ae4"
-                  CURR_STREAK_NUM: "CDD6F4"
-                  SIDE_NUMS: "b27ae4"
-                  CURR_STREAK_LABEL: "b27ae4"
-                  SIDE_LABELS: "CDD6F4"
-                  DATES: "a6adc8"
+                  STROKE: "#313244"
+                  RING: "#b27ae4"
+                  FIRE: "#b27ae4"
+                  CURR_STREAK_NUM: "#CDD6F4"
+                  SIDE_NUMS: "#b27ae4"
+                  CURR_STREAK_LABEL: "#b27ae4"
+                  SIDE_LABELS: "#CDD6F4"
+                  DATES: "#a6adc8"
 
             - name: Generate contribution snake
               uses: Platane/snk/svg-only@v3.5.0
