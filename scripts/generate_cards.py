@@ -8,7 +8,14 @@ GITHUB_USERNAME = "Schryzon"
 PROFILE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "profile")
 
 PINNED_REPOS = [
-    {"owner": "sal063", "repo": "AC6_recomp", "filename": "pin-ac6-recomp.svg", "show_owner": True},
+    {
+        "owner": "sal063",
+        "repo": "AC6_recomp",
+        "filename": "pin-ac6-recomp.svg",
+        "show_owner": True,
+        "frozen": True,
+        "reason": "Frozen pre-DMCA snapshot (HTTP 451 since 2026-12-03)",
+    },
     {"owner": "mlafeldt", "repo": "cb2util", "filename": "pin-cb2util.svg", "show_owner": True},
     {"owner": "Schryzon", "repo": "RVDiA", "filename": "pin-rvdia.svg", "show_owner": False},
     {"owner": "Schryzon", "repo": "NetTracer", "filename": "pin-nettracer.svg", "show_owner": False},
@@ -125,10 +132,17 @@ for (const r of repos) {
     console.log(`[GENERATED] ${r.filename} (${res.content.length} bytes)`);
 }
 """
+        active_repos = []
+        for item in PINNED_REPOS:
+            if item.get("frozen"):
+                print(f"[SKIP-FROZEN] {item['owner']}/{item['repo']} ({item.get('reason', 'frozen')})")
+                continue
+            active_repos.append(item)
+
         env = os.environ.copy()
         env["PAT_1"] = self.token
         env["TARGET_DIR"] = self.target_dir
-        env["REPOS_JSON"] = json.dumps(PINNED_REPOS)
+        env["REPOS_JSON"] = json.dumps(active_repos)
 
         res = subprocess.run(["node", "--input-type=module", "-e", js_script], env=env, capture_output=True, text=True)
         if res.returncode != 0:
@@ -148,6 +162,9 @@ def check_repos_health(token: str):
     for item in PINNED_REPOS:
         owner = item.get("owner", GITHUB_USERNAME)
         repo_name = item["repo"]
+        if item.get("frozen"):
+            print(f"[FROZEN] {owner}/{repo_name} | {item.get('reason', 'Frozen static snapshot')}")
+            continue
         url = f"https://api.github.com/repos/{owner}/{repo_name}"
         resp = requests.get(url, headers=headers)
         if resp.status_code == 200:
