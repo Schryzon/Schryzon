@@ -166,7 +166,7 @@ class Stats_Card_Generator:
               orderBy: { direction: DESC, field: STARGAZERS }
               after: $after
             ) {
-              nodes { stargazers { totalCount } }
+              nodes { stargazerCount }
               pageInfo { hasNextPage endCursor }
             }
           }
@@ -187,7 +187,7 @@ class Stats_Card_Generator:
                 user_meta = user
 
             repos = user["repositories"]
-            total_stars += sum(node["stargazers"]["totalCount"] for node in repos["nodes"])
+            total_stars += sum(node["stargazerCount"] for node in repos["nodes"])
             if not repos["pageInfo"]["hasNextPage"]:
                 break
             after_cursor = repos["pageInfo"]["endCursor"]
