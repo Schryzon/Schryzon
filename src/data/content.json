@@ -27,7 +27,7 @@
         "fun_facts": [
             "Informatics Engineering student at Universitas Mataram (GPA: 3.99/4.00)",
             "Google Cloud Arcade Facilitator 2026 (Top 40 Facilitator & Top 20 Guild Master Indonesia)",
-            "2nd Place INFORNATION 2026 & Pesta Data Nasional (PeDaS) 2025/2026 National Finalist",
+            "1st Place NTB Provincial Winner (PeDaS 2026), 2nd Place INFORNATION 2026 & 2nd Place FESTA PKM (KC) Best Paper",
             "Active Contributor & Academic Mentor at HMIF FT-UNRAM",
             "Member & Ephotech Olympiad Committee at G-Tech Resman (2021 - 2024)",
             "Creator of RVDiA Discord bot (30,000+ users)",
@@ -328,7 +328,7 @@
         },
         {
             "repo": "pedas2026-pandi-radar",
-            "description_override": "PANDI ccTLD .id Sovereign DNS Health and Threat Radar interactive dashboard built for Pesta Data Nasional (PeDaS) 2026 Finals (Bronze Award & National Finalist) with Streamlit, Plotly, and Apache Parquet matrices.",
+            "description_override": "PANDI ccTLD .id Sovereign DNS Health and Threat Radar interactive dashboard built for Pesta Data Nasional (PeDaS) 2026 (1st Place NTB Provincial Winner, Bronze Award & National Finalist) with Streamlit, Plotly, and Apache Parquet matrices.",
             "tags": [
                 "Python",
                 "Streamlit",
@@ -606,16 +606,22 @@
     ],
     "competitions": [
         {
+            "name": "🥇 | Pesta Data Nasional (PeDaS) 2026",
+            "year": 2026,
+            "result": "1st Place Provincial Winner (NTB), Bronze Award & National Finalist (PANDI ccTLD DNS Radar)",
+            "organizer": "APTIKOM & PANDI"
+        },
+        {
+            "name": "🥈 | FESTA PKM (KC) Best Paper",
+            "year": 2026,
+            "result": "2nd Place Best Paper (PKM-KC)",
+            "organizer": "UKM PRIMA UNRAM"
+        },
+        {
             "name": "🥈 | INFORNATION Technology Exhibition 2026",
             "year": 2026,
             "result": "2nd Place Winner (3Dēx Platform)",
             "organizer": "HMIF FT-UNRAM"
-        },
-        {
-            "name": "🥉 | Pesta Data Nasional (PeDaS) 2026",
-            "year": 2026,
-            "result": "Bronze Award & National Finalist (PANDI ccTLD DNS Radar)",
-            "organizer": "APTIKOM & PANDI"
         },
         {
             "name": "🏆 | Google Skills Arcade Facilitator 2026",
@@ -626,7 +632,8 @@
         {
             "name": "🏆 | #JuaraVibeCoding",
             "year": 2026,
-            "result": "Recognized Project (yōmu!)"
+            "result": "Recognized Project (yōmu!)",
+            "organizer": "Google for Developers Indonesia"
         },
         {
             "name": "🏆 | TechSprint Innovation Cup Web Developer Competition",
