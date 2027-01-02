@@ -1,6 +1,6 @@
 import type { TargetRole } from '../../types/content'
 import ScrollReveal from '../ui/ScrollReveal'
-import { Briefcase, Cloud, Infinity, Server, Cpu } from 'lucide-react'
+import { Briefcase, Cloud, Infinity as InfinityIcon, Server, Cpu } from 'lucide-react'
 
 interface TargetRolesProps {
     data: TargetRole[]
@@ -8,7 +8,7 @@ interface TargetRolesProps {
 
 const ROLE_ICONS: Record<string, React.ComponentType<{ size?: number; color?: string }>> = {
     'Cloud Engineer': Cloud,
-    'DevOps Engineer': Infinity,
+    'DevOps Engineer': InfinityIcon,
     'Backend Developer': Server,
     'Platform Engineer': Cpu,
 }

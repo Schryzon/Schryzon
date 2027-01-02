@@ -14,7 +14,14 @@ const resolve_asset_url = (path?: string) => {
     return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 }
 
+const EDUCATION_LOGOS: Record<string, string> = {
+    'University of Mataram': 'images/orgs/university_of_mataram.png',
+    'University of Pennsylvania': 'images/orgs/university_of_pennsylvania.png',
+}
+
 const ISSUER_LOGOS: Record<string, string> = {
+    'AI Singapore': 'images/orgs/ai_singapore.png',
+    'Google Cloud Arcade Facilitator Program': 'images/orgs/google_cloud_arcade_facilitator_program.png',
     'Google Cloud Asia Pacific': 'images/orgs/google_cloud_asia_pacific.png',
     'Google Cloud Skills Boost': 'images/orgs/google_cloud_skills_boost.png',
     'Google for Education': 'images/orgs/google_for_education.png',
@@ -24,12 +31,16 @@ const ISSUER_LOGOS: Record<string, string> = {
     'MySkill': 'images/orgs/myskill.png',
     'University of Mataram': 'images/orgs/university_of_mataram.png',
     'University of Pennsylvania': 'images/orgs/university_of_pennsylvania.png',
+    'Unram S-Cube Center': 'images/orgs/unram_s_cube_center.png',
+    'Universitas Negeri Surabaya': 'images/orgs/universitas_negeri_surabaya.png',
     'Udemy': 'images/orgs/udemy.png',
     'BCG X': 'images/orgs/bcg_x.png',
     'Discord': 'images/orgs/discord.png',
     'Telkom University': 'images/orgs/telkom_university.png',
     'Institut Teknologi Bandung': 'images/orgs/institut_teknologi_bandung.png',
     'HMIF FT-UNRAM': 'images/orgs/hmif.png',
+    'Kementerian Pendidikan dan Kebudayaan (Ministry of Education and Culture Republic of Indonesia)': 'images/orgs/kementerian_pendidikan_dan_kebudayaan_ministry_of_education_and_culture_republic_of_indonesia.png',
+    'Himpunan Mahasiswa Teknologi Informasi Universitas Udayana': 'images/orgs/himpunan_mahasiswa_teknologi_informasi_universitas_udayana.png',
 }
 
 export default function Experience({ experience, education, certifications }: ExperienceProps) {
@@ -133,26 +144,31 @@ export default function Experience({ experience, education, certifications }: Ex
                                 Education
                             </h3>
                             <div className="timeline">
-                                {displayed_education.map((edu, i) => (
-                                    <article key={i} className="glass-card timeline-item">
-                                        <div className="timeline-dot" />
-                                        <div className="timeline-period">{edu.period}</div>
-                                        <div className="timeline-title">{edu.degree}</div>
-                                        <div className="timeline-org-row">
-                                            <img
-                                                src={resolve_asset_url('images/orgs/university_of_mataram.png')}
-                                                alt="University logo"
-                                                className="timeline-org-logo"
-                                                loading="lazy"
-                                                onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
-                                            />
-                                            <span className="timeline-org" style={{ marginBottom: 0 }}>
-                                                {edu.field ? `${edu.field} - ` : ''}{edu.university}
-                                                {edu.gpa ? ` (GPA: ${edu.gpa})` : ''}
-                                            </span>
-                                        </div>
-                                    </article>
-                                ))}
+                                {displayed_education.map((edu, i) => {
+                                    const edu_logo = EDUCATION_LOGOS[edu.university]
+                                    return (
+                                        <article key={i} className="glass-card timeline-item">
+                                            <div className="timeline-dot" />
+                                            <div className="timeline-period">{edu.period}</div>
+                                            <div className="timeline-title">{edu.degree}</div>
+                                            <div className="timeline-org-row">
+                                                {edu_logo && (
+                                                    <img
+                                                        src={resolve_asset_url(edu_logo)}
+                                                        alt={`${edu.university} logo`}
+                                                        className="timeline-org-logo"
+                                                        loading="lazy"
+                                                        onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
+                                                    />
+                                                )}
+                                                <span className="timeline-org" style={{ marginBottom: 0 }}>
+                                                    {edu.field ? `${edu.field} - ` : ''}{edu.university}
+                                                    {edu.gpa ? ` (GPA: ${edu.gpa})` : ''}
+                                                </span>
+                                            </div>
+                                        </article>
+                                    )
+                                })}
                             </div>
                         </div>
                     </ScrollReveal>

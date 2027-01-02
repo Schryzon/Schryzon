@@ -7,29 +7,24 @@ type Theme = 'default-purple' | 'cyberpunk-cyan' | 'emerald-green' | 'sunset-ora
 const THEMES: Theme[] = ['default-purple', 'cyberpunk-cyan', 'emerald-green', 'sunset-orange']
 
 export default function AccentCustomizer() {
-    const [theme, set_theme] = useState<Theme>('default-purple')
+    const [theme, set_theme] = useState<Theme>(() => {
+        const stored = localStorage.getItem('schryzon_portfolio_accent') as Theme | null
+        return stored && THEMES.includes(stored) ? stored : 'default-purple'
+    })
 
     useEffect(() => {
-        const stored = localStorage.getItem('schryzon_portfolio_accent') as Theme
-        if (stored && THEMES.includes(stored)) {
-            set_theme(stored)
-            if (stored !== 'default-purple') {
-                document.documentElement.setAttribute('data-theme', stored)
-            }
+        if (theme === 'default-purple') {
+            document.documentElement.removeAttribute('data-theme')
+        } else {
+            document.documentElement.setAttribute('data-theme', theme)
         }
-    }, [])
+    }, [theme])
 
     const cycle_theme = () => {
         const idx = THEMES.indexOf(theme)
         const next = THEMES[(idx + 1) % THEMES.length]
         set_theme(next)
         localStorage.setItem('schryzon_portfolio_accent', next)
-        
-        if (next === 'default-purple') {
-            document.documentElement.removeAttribute('data-theme')
-        } else {
-            document.documentElement.setAttribute('data-theme', next)
-        }
     }
 
     return (

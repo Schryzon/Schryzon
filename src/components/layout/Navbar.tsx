@@ -26,7 +26,7 @@ export default function Navbar() {
     return (
         <>
             <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-                <a href="/" className="navbar-logo">
+                <a href="#hero" className="navbar-logo">
                     <span>{'<'}</span>Schryzon<span>{'/>'}</span>
                 </a>
 

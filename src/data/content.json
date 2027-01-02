@@ -4,7 +4,7 @@
         "handle": "Schryzon",
         "taglines": [
             "Informatics Engineering '24 UNRAM",
-            "Jr. Machine Learning & Backend Engineer",
+            "Cloud, DevOps, Backend & ML Engineer",
             "Building robust backend & ML systems since 2021",
             "CI/CD pipelines that actually work",
             "Lo and behold, my great prowess",
@@ -17,19 +17,20 @@
     },
     "about": {
         "bio": [
-            "Hey! I am I Nyoman Widiyasa Jayananda, also known as Jay or Schryzon. I am a Junior Machine Learning and Backend Engineer, currently pursuing a Bachelor of Informatics Engineering at the University of Mataram, Indonesia.",
-            "With over five years of experience since 2021, I have successfully developed and maintained complex public systems. I served as the Vice President of G-Tech Resman, where I led technical training and built RVDiA - a verified Discord bot with 30k+ users.",
-            "When I am not training neural networks, designing REST APIs, or tuning databases, I am probably writing lore, watching Kamen Rider Tokusatsu, or learning Japanese (which I speak at a limited working proficiency)."
+            "Hey! I am I Nyoman Widiyasa Jayananda, also known as Jay or Schryzon. I am a Cloud, Backend, and Machine Learning Engineer currently pursuing a Bachelor of Informatics Engineering at the University of Mataram, Indonesia.",
+            "With over five years of experience since 2021, I have designed and maintained production systems across cloud infrastructure, networking utilities, low-level C/C++ and Rust tooling, and AI platforms. During my time as a Member and Ephotech Olympiad Committee member at G-Tech Resman, I built RVDiA - a verified Discord bot serving 30k+ users.",
+            "When I am not training neural networks, designing REST APIs, or reverse-engineering game engines, I am probably writing lore for Phantasm of Xydos, watching Kamen Rider Tokusatsu, or studying Japanese (which I speak at a limited working proficiency)."
         ],
         "quote": "Lo and behold, my great prowess.",
         "quote_author": "I Nyoman Widiyasa Jayananda",
         "years_experience": 5,
         "fun_facts": [
-            "Informatics Engineering student at Universitas Mataram (GPA: 4.00/4.00)",
-            "Active Contributor to HMIF-FT UNRAM",
-            "Former Vice President of G-Tech Resman",
+            "Informatics Engineering student at Universitas Mataram (GPA: 3.99/4.00)",
+            "Google Cloud Arcade Facilitator 2026 (Top 40 Facilitator & Top 20 Guild Master Indonesia)",
+            "2nd Place INFORNATION 2026 & Pesta Data Nasional (PeDaS) 2025/2026 National Finalist",
+            "Active Contributor & Academic Mentor at HMIF FT-UNRAM",
+            "Member & Ephotech Olympiad Committee at G-Tech Resman (2021 - 2024)",
             "Creator of RVDiA Discord bot (30,000+ users)",
-            "Overly committed for my own good at times",
             "Heisei Kamen Rider & Ultraman enthusiast",
             "Despite making myself look serious, I am actually laughing my ass off deep inside lol"
         ],
@@ -59,6 +60,14 @@
                 {
                     "name": "Python",
                     "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                },
+                {
+                    "name": "Rust",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg"
+                },
+                {
+                    "name": "C",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
                 },
                 {
                     "name": "C++",
@@ -102,6 +111,14 @@
                     "icon_url": "data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TlZJRElBPC90aXRsZT48cGF0aCBkPSJNOC45NDggOC43OTh2LTEuNDNhNi43IDYuNyAwIDAgMSAuNDI0LS4wMThjMy45MjItLjEyNCA2LjQ5MyAzLjM3NCA2LjQ5MyAzLjM3NHMtMi43NzQgMy44NTEtNS43NSAzLjg1MWMtLjM5OCAwLS43ODctLjA2Mi0xLjE1OC0uMTg1di00LjM0NmMxLjUyOC4xODUgMS44MzcuODU3IDIuNzQ3IDIuMzg1bDIuMDQtMS43MTRzLTEuNDkyLTEuOTUyLTQtMS45NTJhNi4wMTYgNi4wMTYgMCAwIDAtLjc5Ni4wMzVtMC00LjczNXYyLjEzOGwuNDI0LS4wMjdjNS40NS0uMTg1IDkuMDEgNC40NyA5LjAxIDQuNDdzLTQuMDggNC45NjQtOC4zMyA0Ljk2NGMtLjM3IDAtLjczMy0uMDM1LTEuMDk1LS4wOTd2MS4zMjVjLjMuMDM1LjYxLjA2Mi45MS4wNjIgMy45NTcgMCA2LjgyLTIuMDIzIDkuNTkzLTQuNDA4LjQ1OS4zNzEgMi4zNCAxLjI2MyAyLjczIDEuNjUyLTIuNjMzIDIuMjA4LTguNzcyIDMuOTg0LTEyLjI1MyAzLjk4NC0uMzM1IDAtLjY1My0uMDE4LS45NzEtLjA1M3YxLjg2NEgyNFY0LjA2M3ptMCAxMC4zMjZ2MS4xMzFjLTMuNjU3LS42NTQtNC42NzMtNC40Ni00LjY3My00LjQ2czEuNzU4LTEuOTQ0IDQuNjczLTIuMjYydjEuMjM3SDguOTRjLTEuNTI4LS4xODYtMi43MyAxLjI0NS0yLjczIDEuMjQ1cy42OCAyLjQxMiAyLjczOSAzLjExTTIuNDU2IDEwLjlzMi4xNjQtMy4xOTcgNi41LTMuNTMzVjYuMjAxQzQuMTUzIDYuNTkgMCAxMC42NTMgMCAxMC42NTNzMi4zNSA2LjgwMiA4Ljk0OCA3LjQydi0xLjIzN2MtNC44NC0uNi02LjQ5Mi01LjkzNi02LjQ5Mi01LjkzNnoiLz48L3N2Zz4="
                 },
                 {
+                    "name": "Google Gemini",
+                    "icon_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%234285F4%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%239B72CB%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23D96570%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23g)%22%20d%3D%22M12%202c.6%205.2%204.8%209.4%2010%2010-5.2.6-9.4%204.8-10%2010-.6-5.2-4.8-9.4-10-10%205.2-.6%209.4-4.8%2010-10z%22%2F%3E%3C%2Fsvg%3E"
+                },
+                {
+                    "name": "Hugging Face",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg"
+                },
+                {
                     "name": "OpenCV",
                     "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg"
                 },
@@ -123,8 +140,36 @@
             "category": "Backend & Databases",
             "skills": [
                 {
+                    "name": "FastAPI",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+                },
+                {
+                    "name": "Node.js",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                },
+                {
+                    "name": "Express",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+                },
+                {
+                    "name": "Next.js",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+                },
+                {
+                    "name": "React",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                },
+                {
+                    "name": "Prisma",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg"
+                },
+                {
                     "name": "PostgreSQL",
                     "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                },
+                {
+                    "name": "MariaDB",
+                    "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg"
                 },
                 {
                     "name": "MongoDB",
@@ -204,31 +249,120 @@
     ],
     "featured_projects": [
         {
+            "repo": "Rapid-Screenshot",
+            "description_override": "Native Rust Windows 11 hold-to-rapid-fire lossless screenshot daemon with GPU-native DXGI capture, closed-loop Win+V clipboard sync, and an instant RAM-only picker (Alt+Shift+V).",
+            "tags": [
+                "Rust",
+                "DXGI",
+                "Win32",
+                "Windows 11",
+                "Systems"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/Rapid-Screenshot"
+        },
+        {
+            "repo": "3Dex",
+            "description_override": "3D services and asset marketplace awarded 2nd Place at INFORNATION Technology Exhibition 2026 (3dex.studio). Built with Next.js, Express, Prisma ORM, PostgreSQL (pgvector), Midtrans automated royalty splits, and Docker/PM2 sync.",
+            "tags": [
+                "TypeScript",
+                "Next.js",
+                "PostgreSQL",
+                "Prisma",
+                "Docker"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/3Dex"
+        },
+        {
+            "repo": "pktforge",
+            "description_override": "High-speed offline Cisco Packet Tracer 7 (.pkt/.pka) decompiler, compiler, and topology automation suite powered by a C-accelerated Twofish/EAX engine (<15 ms) extracting IOS configs across 100+ devices.",
+            "tags": [
+                "C",
+                "Python",
+                "Networking",
+                "Cisco",
+                "Cryptography"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/pktforge"
+        },
+        {
+            "repo": "signet",
+            "description_override": "Local-first digital document signing and verification tool (v1.0.0) using Ed25519 and RSA-PSS detached canonical JSON sidecars for offline integrity verification with zero server dependency.",
+            "tags": [
+                "Python",
+                "Cryptography",
+                "Ed25519",
+                "RSA-PSS",
+                "CLI"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/signet"
+        },
+        {
+            "repo": "Basara-2-Heroes-Boss-Mod",
+            "description_override": "Open-source C++ community Boss Mode fork of the Sengoku Basara 2: Heroes PC port featuring 5 difficulties, R2 lock-on, boss form parity, authentic boss poses/voices, and an in-game mod menu alongside upstream engine optimizations.",
+            "tags": [
+                "C++",
+                "Reverse Engineering",
+                "PS2",
+                "Game Modding",
+                "Windows"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/Basara-2-Heroes-Boss-Mod"
+        },
+        {
             "repo": "yomu",
-            "description_override": "A lightweight, dynamic linguistic augmentation layer for the web. yomu injects real-time pronunciation guides (Furigana, Pinyin, and Transliterations) directly above the text in the DOM, keeping you in a state of reading flow. Powered by a Manifest V3 browser extension, Fast Python FastAPI server deployed on Google Cloud Run, and Gemini Flash-latest for deep grammar analysis.",
+            "description_override": "Recognized in #JuaraVibeCoding. A lightweight real-time linguistic augmentation layer injecting Furigana, Pinyin, and transliterations directly into the DOM via a <50KB Manifest V3 browser extension, PWA, FastAPI on Google Cloud Run, and Gemini grammar analysis.",
             "tags": [
                 "Python",
                 "FastAPI",
                 "NLP",
                 "Google Cloud Run",
-                "Chrome Extension",
-                "AI"
+                "Chrome Extension"
             ],
             "featured": true,
             "image_url": "https://opengraph.githubassets.com/1/Schryzon/yomu"
         },
         {
-            "repo": "3Dex",
-            "description_override": "3D services and asset marketplace where 3D artists and 3D printers get their fair share of both profit and exposure.",
+            "repo": "pedas2026-pandi-radar",
+            "description_override": "PANDI ccTLD .id Sovereign DNS Health and Threat Radar interactive dashboard built for Pesta Data Nasional (PeDaS) 2026 Finals (Bronze Award & National Finalist) with Streamlit, Plotly, and Apache Parquet matrices.",
             "tags": [
-                "Next.js",
-                "React",
-                "PostgreSQL",
-                "Docker",
-                "Marketplace"
+                "Python",
+                "Streamlit",
+                "Data Science",
+                "DNS",
+                "Parquet"
             ],
             "featured": true,
-            "image_url": "https://opengraph.githubassets.com/1/Schryzon/3Dex"
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/pedas2026-pandi-radar"
+        },
+        {
+            "repo": "RVDiA",
+            "description_override": "Verified multipurpose Discord Bot serving 30k+ users. Powered by Python asyncio, PostgreSQL + Prisma ORM, aiohttp REST APIs, Google Gemini integration, a turn-based RPG system, and OpenCV image pipelines.",
+            "tags": [
+                "Python",
+                "Discord",
+                "AI",
+                "PostgreSQL",
+                "Docker"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/RVDiA"
+        },
+        {
+            "repo": "NetTracer",
+            "description_override": "Java-based Cisco IOS and Spanning Tree Protocol (STP) simulator for network topology analysis and learning.",
+            "tags": [
+                "Java",
+                "Networking",
+                "Cisco",
+                "STP"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/NetTracer"
         },
         {
             "repo": "XFFS",
@@ -243,16 +377,29 @@
             "image_url": "https://opengraph.githubassets.com/1/Schryzon/XFFS"
         },
         {
-            "repo": "NetTracer",
-            "description_override": "Java-based Cisco IOS and Spanning Tree Protocol (STP) simulator for network topology analysis and learning.",
+            "repo": "Chess-Legends",
+            "description_override": "Java OOP Practicum tactical desktop chess game parodying MLBB, engineered with AWT/Swing UI, core threading, and a normalized 3NF MariaDB JDBC DAO architecture.",
             "tags": [
                 "Java",
-                "Networking",
-                "Cisco",
-                "STP"
+                "Swing",
+                "MariaDB",
+                "JDBC",
+                "OOP"
             ],
             "featured": true,
-            "image_url": "https://opengraph.githubassets.com/1/Schryzon/NetTracer"
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/Chess-Legends"
+        },
+        {
+            "repo": "AeroVision",
+            "description_override": "Digital image processing and computer vision study classifying commercial aircraft imagery using comparative KNN, SVM, and Random Forest pipelines.",
+            "tags": [
+                "Python",
+                "Machine Learning",
+                "Computer Vision",
+                "scikit-learn"
+            ],
+            "featured": true,
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/AeroVision"
         },
         {
             "repo": "Kanzeon",
@@ -280,17 +427,17 @@
             "image_url": "https://opengraph.githubassets.com/1/Schryzon/Neuro-CPP"
         },
         {
-            "repo": "RVDiA",
-            "description_override": "A verified multipurpose Discord Bot with 23k+ users. Features Google Gemini integration, a turn-based RPG system, and advanced image processing with OpenCV.",
+            "repo": "mpyCUDA",
+            "description_override": "Python-wrapped MPI, Apache Spark, and CUDA experiments for parallel and GPU computing research.",
             "tags": [
                 "Python",
-                "Discord",
-                "AI",
-                "PostgreSQL",
-                "Docker"
+                "CUDA",
+                "MPI",
+                "HPC",
+                "Spark"
             ],
             "featured": true,
-            "image_url": "https://opengraph.githubassets.com/1/Schryzon/RVDiA"
+            "image_url": "https://opengraph.githubassets.com/1/Schryzon/mpyCUDA"
         },
         {
             "repo": "RVDiA-WA",
@@ -303,26 +450,54 @@
             ],
             "featured": true,
             "image_url": "https://opengraph.githubassets.com/1/Schryzon/RVDiA-WA"
-        },
-        {
-            "repo": "mpyCUDA",
-            "description_override": "Python-wrapped MPI and CUDA experiments for parallel and GPU computing research.",
-            "tags": [
-                "Python",
-                "CUDA",
-                "MPI",
-                "HPC"
-            ],
-            "featured": true,
-            "image_url": "https://opengraph.githubassets.com/1/Schryzon/mpyCUDA"
         }
     ],
     "experience": [
         {
+            "org": "Telkom University",
+            "role": "ICoDSA 2026 Master of Ceremony",
+            "period": "Sep 2026",
+            "description": "Hosted sessions in English for the International Conference on Data Science and Its Applications (ICoDSA 2026), coordinating schedules with the Telkom University Bandung organizing committee and speakers.",
+            "type": "volunteering",
+            "logo_url": "images/orgs/telkom_university.png"
+        },
+        {
+            "org": "HMIF FT-UNRAM",
+            "role": "Next.js & Modern Frontend Mentor",
+            "period": "Aug 2026 - Sep 2026",
+            "description": "Served as technical mentor in modern web development training covering Next.js App Router, TypeScript, REST APIs, code reviews, rendering performance, and Vercel/Docker deployments.",
+            "type": "work",
+            "logo_url": "images/orgs/hmif.png"
+        },
+        {
             "org": "University of Mataram",
-            "role": "Programming Lead Assistant Lecturer",
-            "period": "Apr 2026 - Present",
-            "description": "Leading assistant lecturing tasks for programming courses, supervising lab sessions, and guiding Informatics students.",
+            "role": "UNRAM, UM, & USM Inbound Mobility Participant",
+            "period": "Aug 2026",
+            "description": "Selected participant for the tri-university international academic mobility program connecting Universitas Mataram (UNRAM), Universiti Malaya (UM), and Universiti Sains Malaysia (USM).",
+            "type": "volunteering",
+            "logo_url": "images/orgs/university_of_mataram.png"
+        },
+        {
+            "org": "Google Cloud Arcade Facilitator Program",
+            "role": "Indonesian Facilitator 2026",
+            "period": "Jul 2026 - Sep 2026",
+            "description": "Awarded Top 40 Facilitator & Top 20 Guild Master Indonesia alongside Milestone 1 Achiever honors. Mentored 60 active participants across Google Cloud Compute, Kubernetes, Vertex AI, and IAM, guiding 4 to complete all milestones.",
+            "type": "work",
+            "logo_url": "images/orgs/google_cloud_arcade_facilitator_program.png"
+        },
+        {
+            "org": "University of Mataram",
+            "role": "Digitalogy General Lecture Master of Ceremony",
+            "period": "Jul 2026",
+            "description": "Hosted the Digitalogy General Lecture by Prof. Junseok Hwang (Seoul National University) in English and moderated the Q&A discussion between speaker and attendees.",
+            "type": "volunteering",
+            "logo_url": "images/orgs/university_of_mataram.png"
+        },
+        {
+            "org": "University of Mataram",
+            "role": "Programming Coordinator Assistant Lecturer",
+            "period": "Apr 2026 - Jun 2026",
+            "description": "Led and coordinated 18 practicum teaching assistants delivering programming lab sessions for 142 undergraduate Informatics students, standardizing syllabi, problem sets, and evaluation workflows.",
             "type": "work",
             "logo_url": "images/orgs/university_of_mataram.png"
         },
@@ -330,7 +505,7 @@
             "org": "HMIF FT-UNRAM",
             "role": "Linear Algebra & Programming Mentor",
             "period": "Mar 2026 - May 2026",
-            "description": "Mentoring fellow undergraduate students in linear algebra and core programming topics to build robust fundamentals.",
+            "description": "Mentored fellow undergraduate students in programming algorithms, core data structures, and computational linear algebra using Python.",
             "type": "work",
             "logo_url": "images/orgs/hmif.png"
         },
@@ -338,7 +513,7 @@
             "org": "University of Mataram",
             "role": "Digital Systems Assistant Lecturer",
             "period": "Sep 2025 - Dec 2025",
-            "description": "Successfully taught and assisted a group of 7 students from the international class in digital systems design.",
+            "description": "Instructed and assisted an international class cohort of 7 overseas students in English across logic circuit design, Boolean minimization, and digital simulation.",
             "type": "work",
             "logo_url": "images/orgs/university_of_mataram.png"
         },
@@ -346,7 +521,7 @@
             "org": "HMIF FT-UNRAM",
             "role": "Web Developer Training Participant",
             "period": "Aug 2025 - Oct 2025",
-            "description": "Completed intensive training, achieving the Best Project 3 certificate for high-quality web implementation.",
+            "description": "Completed intensive web development training, achieving the Best Project #3 certificate for high-quality web implementation.",
             "type": "org",
             "logo_url": "images/orgs/hmif.png"
         },
@@ -354,7 +529,7 @@
             "org": "Google Cloud Arcade Facilitator Program",
             "role": "Indonesian Facilitator 2025",
             "period": "Jul 2025 - Sep 2025",
-            "description": "Guided 47 participants overall, successfully mentoring 1 to the Ultimate Milestone, 1 to the Third Milestone, and 4 to the First Milestone.",
+            "description": "Guided 47 participants overall, mentoring 1 to the Ultimate Milestone, 1 to the Third Milestone, and 4 to the First Milestone.",
             "type": "work",
             "logo_url": "images/orgs/google_cloud_arcade_facilitator_program.png"
         },
@@ -370,7 +545,7 @@
             "org": "Coding Camp powered by DBS Foundation",
             "role": "Machine Learning Cohort (Progressive)",
             "period": "Feb 2025 - Sep 2025",
-            "description": "Completed extensive machine learning training focused on core AI models, neural networks, and applications.",
+            "description": "Completed extensive machine learning training focused on core AI models, neural networks, and applied ML pipelines.",
             "type": "work",
             "logo_url": "images/orgs/coding_camp_powered_by_dbs_foundation.png"
         },
@@ -378,49 +553,25 @@
             "org": "HMIF FT-UNRAM",
             "role": "Member & LinkedIn Page Manager",
             "period": "Feb 2025 - Present",
-            "description": "Serving as an active member of the Informatics Student Association and managing the official LinkedIn page to enhance digital outreach.",
+            "description": "Serving as an active member of the Informatics Student Association focusing on academic peer mentorship while managing the official LinkedIn page to strengthen digital outreach.",
             "type": "org",
             "logo_url": "images/orgs/hmif.png"
         },
         {
             "org": "Genesis of Technology (GTECHRESMAN)",
-            "role": "Member & Ex-Vice President",
-            "period": "Aug 2021 - Apr 2024",
-            "description": "Promoted technical initiatives across Bali schools, coordinated organization systems, and designed RVDiA Discord bot serving 30k+ users.",
+            "role": "Ephotech 2022 & 2023 Olympiad Committee",
+            "period": "Jul 2022 - Oct 2023",
+            "description": "Authored competition quizzes and provided core technical coordination for regional high-school Microsoft Excel Olympiads.",
             "type": "org",
             "logo_url": "images/orgs/genesis_of_technology_gtechresman.png"
         },
         {
             "org": "Genesis of Technology (GTECHRESMAN)",
-            "role": "Ephotech 2022 & 2023 Olympiad Committee",
-            "period": "Jul 2022 - Oct 2023",
-            "description": "Created quizzes and provided core technical coordination for high-school Microsoft Excel Olympiads.",
+            "role": "Member",
+            "period": "Aug 2021 - Apr 2024",
+            "description": "Active member of the student technology community in Denpasar participating in coding, robotics, and networking workshops, where the RVDiA Discord bot (30k+ users) originated.",
             "type": "org",
             "logo_url": "images/orgs/genesis_of_technology_gtechresman.png"
-        },
-        {
-            "org": "Telkom University",
-            "role": "ICoDSA 2026 Master of Ceremony",
-            "period": "Sep 2026",
-            "description": "Master of Ceremony for the International Conference on Data Science and Its Applications (ICoDSA 2026) in collaboration with Telkom University.",
-            "type": "volunteering",
-            "logo_url": "images/orgs/telkom_university.png"
-        },
-        {
-            "org": "University of Mataram",
-            "role": "UNRAM, UM, & USM Inbound Mobility Participant",
-            "period": "Aug 2026",
-            "description": "Selected participant for the tri-university international academic mobility program connecting UNRAM, Universiti Malaya (UM), and Universiti Sains Malaysia (USM).",
-            "type": "volunteering",
-            "logo_url": "images/orgs/university_of_mataram.png"
-        },
-        {
-            "org": "University of Mataram",
-            "role": "Digitalogy General Lecture Master of Ceremony",
-            "period": "Jul 2026",
-            "description": "Served as the Master of Ceremony for the prestigious Digitalogy General Lecture event organized by University of Mataram.",
-            "type": "volunteering",
-            "logo_url": "images/orgs/university_of_mataram.png"
         }
     ],
     "education": [
@@ -429,7 +580,7 @@
             "degree": "Bachelor of Informatics Engineering",
             "field": "Informatics Engineering (Teknik Informatika)",
             "period": "Aug 2024 - Jun 2028",
-            "gpa": "4.00/4.00 (4th Semester, International Class)"
+            "gpa": "3.99/4.00 (International Class)"
         },
         {
             "university": "University of Pennsylvania",
@@ -443,7 +594,7 @@
             "degree": "High School Diploma",
             "field": "Science (IPA)",
             "period": "Jul 2021 - Apr 2024",
-            "gpa": "96.7/100 (#2, G-Tech Resman, Ephotech Committee)"
+            "gpa": "96.7/100 (#3 SNBP MIPA, G-Tech Resman, Ephotech Committee)"
         },
         {
             "university": "SMP Kristen 1 Harapan Denpasar",
@@ -454,6 +605,29 @@
         }
     ],
     "competitions": [
+        {
+            "name": "🥈 | INFORNATION Technology Exhibition 2026",
+            "year": 2026,
+            "result": "2nd Place Winner (3Dēx Platform)",
+            "organizer": "HMIF FT-UNRAM"
+        },
+        {
+            "name": "🥉 | Pesta Data Nasional (PeDaS) 2026",
+            "year": 2026,
+            "result": "Bronze Award & National Finalist (PANDI ccTLD DNS Radar)",
+            "organizer": "APTIKOM & PANDI"
+        },
+        {
+            "name": "🏆 | Google Skills Arcade Facilitator 2026",
+            "year": 2026,
+            "result": "Top 40 Facilitator & Top 20 Guild Master Indonesia",
+            "organizer": "Google Cloud"
+        },
+        {
+            "name": "🏆 | #JuaraVibeCoding",
+            "year": 2026,
+            "result": "Recognized Project (yōmu!)"
+        },
         {
             "name": "🏆 | TechSprint Innovation Cup Web Developer Competition",
             "year": 2026,
@@ -505,21 +679,33 @@
     ],
     "certifications": [
         {
+            "name": "Google Certified Educator Level 2",
+            "issuer": "Google for Education",
+            "date": "Aug 2026",
+            "url": "https://edu.google.accredible.com/a0e840a4-e2aa-4753-93d0-fca86db03d38"
+        },
+        {
+            "name": "Gemini Certified Student (University)",
+            "issuer": "Google for Education",
+            "date": "Aug 2026",
+            "url": "https://edu.google.accredible.com/a77abf00-c1e4-4643-86f2-92ff6ac0a815#acc.vkch1ZCI"
+        },
+        {
+            "name": "Programming Coordinator Assistant",
+            "issuer": "University of Mataram",
+            "date": "Aug 2026",
+            "url": ""
+        },
+        {
             "name": "AI Ready ASEAN Youth Challenge Participant",
             "issuer": "AI Singapore",
             "date": "May 2026",
-            "url": "https://credentials.ap.ai/00292889-e41b-4167-b535-8ec05213c063"
+            "url": "https://www.virtualbadge.io/certificate-validator?credential=00292889-e41b-4167-b535-8ec05213c063"
         },
         {
             "name": "MCF ITB 2026 Data Science Participant",
             "issuer": "Institut Teknologi Bandung",
             "date": "Feb 2026",
-            "url": ""
-        },
-        {
-            "name": "Best Project #3 Web Developer",
-            "issuer": "HMIF FT-UNRAM",
-            "date": "Oct 2025",
             "url": ""
         },
         {
@@ -533,6 +719,12 @@
             "issuer": "Udemy",
             "date": "Jan 2026",
             "url": "https://www.udemy.com/certificate/UC-e9324faf-5aa4-4fe6-a531-79c7b9119402"
+        },
+        {
+            "name": "Best Project #3 Web Developer",
+            "issuer": "HMIF FT-UNRAM",
+            "date": "Oct 2025",
+            "url": ""
         },
         {
             "name": "2nd Runner Up Pesta Data Nasional 2025",
@@ -562,7 +754,7 @@
             "name": "Cloud Technical Series - AI Agents",
             "issuer": "Google Cloud Asia Pacific",
             "date": "Aug 2025",
-            "url": ""
+            "url": "https://www.credential.net/98091e27-9ec1-4a0e-943e-99e10a30aeab"
         },
         {
             "name": "Java Intermediate",
@@ -581,12 +773,6 @@
             "issuer": "BCG X",
             "date": "Jul 2025",
             "url": "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/BCG%20X/eRs7KQWKYLWZZeHW3_BCG%20X_completion_certificate.pdf"
-        },
-        {
-            "name": "ITCC 2023 LCC Participant",
-            "issuer": "Himpunan Mahasiswa Teknologi Informasi Universitas Udayana",
-            "date": "Nov 2023",
-            "url": ""
         },
         {
             "name": "Innovation Lab: Olivia and Gemastik 2025",
@@ -658,19 +844,13 @@
             "name": "Python Introduction for Data Analysis",
             "issuer": "MySkill",
             "date": "Jan 2025",
-            "url": ""
+            "url": "https://drive.google.com/file/d/1UJNjOiEaW8wQcPb3QUEWUgB8IHcpKbtp/view?usp=drivesdk"
         },
         {
             "name": "Machine Learning (Basic)",
             "issuer": "Dicoding Indonesia",
             "date": "Jan 2025",
             "url": "https://www.dicoding.com/certificates/GRX53G36YZ0M"
-        },
-        {
-            "name": "Python Intermediate",
-            "issuer": "Sololearn",
-            "date": "Aug 2024",
-            "url": "https://www.sololearn.com/certificates/CC-7W93WCYQ"
         },
         {
             "name": "Python (Basic)",
@@ -709,12 +889,6 @@
             "url": "https://www.dicoding.com/certificates/0LZ0687KRZ65"
         },
         {
-            "name": "UMEPT",
-            "issuer": "University of Mataram",
-            "date": "Jul 2024",
-            "url": ""
-        },
-        {
             "name": "Artificial Intelligence (Basic)",
             "issuer": "Dicoding Indonesia",
             "date": "Aug 2024",
@@ -727,6 +901,12 @@
             "url": "https://www.dicoding.com/certificates/NVP7QV4LRZR0"
         },
         {
+            "name": "Python Intermediate",
+            "issuer": "Sololearn",
+            "date": "Aug 2024",
+            "url": "https://www.sololearn.com/certificates/CC-7W93WCYQ"
+        },
+        {
             "name": "C++ Intermediate",
             "issuer": "Sololearn",
             "date": "Aug 2024",
@@ -737,6 +917,18 @@
             "issuer": "Sololearn",
             "date": "Aug 2024",
             "url": "https://www.sololearn.com/certificates/CC-OMHMNMVS"
+        },
+        {
+            "name": "UMEPT",
+            "issuer": "University of Mataram",
+            "date": "Jul 2024",
+            "url": ""
+        },
+        {
+            "name": "ITCC 2023 LCC Participant",
+            "issuer": "Himpunan Mahasiswa Teknologi Informasi Universitas Udayana",
+            "date": "Nov 2023",
+            "url": ""
         },
         {
             "name": "Verified Bot Developer",
@@ -756,7 +948,7 @@
         },
         {
             "title": "Backend Developer",
-            "description": "Architecting reliable, high-performance APIs and backend systems in Python, TypeScript, or Java."
+            "description": "Architecting reliable, high-performance APIs and backend systems in Python, TypeScript, Rust, or Java."
         },
         {
             "title": "Platform Engineer",

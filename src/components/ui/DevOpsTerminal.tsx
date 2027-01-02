@@ -53,22 +53,23 @@ export default function DevOpsTerminal() {
         if (trimmed === 'about') {
             set_history([
                 ...new_history,
-                { type: 'output', text: 'Profile: I Nyoman Widiyasa Jayananda (Jay / Schryzon)' },
-                { type: 'output', text: 'Role: Cloud, DevOps & Backend Developer' },
-                { type: 'output', text: 'Location: Mataram, Indonesia' },
+                { type: 'output', text: `Profile: ${content_data.hero.name} (Jay / ${content_data.hero.handle})` },
+                { type: 'output', text: 'Role: Cloud, DevOps, Backend & ML Engineer' },
+                { type: 'output', text: `Location: ${content_data.hero.location}` },
                 { type: 'output', text: 'Bio: Crafting scalable backends, configuring automated CI/CD pipelines, and writing predictably robust systems.' },
             ])
             return
         }
 
         if (trimmed === 'skills') {
+            const skill_lines = content_data.skills.map(group => ({
+                type: 'output' as const,
+                text: `• ${group.category}: ${group.skills.map(s => s.name).join(', ')}`,
+            }))
             set_history([
                 ...new_history,
                 { type: 'success', text: '=== Tech Stack Overview ===' },
-                { type: 'output', text: '• Backend: Node.js, Python, TypeScript, Express, Prisma' },
-                { type: 'output', text: '• Cloud & Infra: Docker, GitHub Actions, Linux, GCP' },
-                { type: 'output', text: '• Databases: PostgreSQL, MongoDB, Redis, MySQL' },
-                { type: 'output', text: '• Tooling: Git, Vite, Bash, VS Code, Scoop' },
+                ...skill_lines,
             ])
             return
         }

@@ -31,3 +31,4 @@ scratch/
 AGENTS.md
 __pycache__/
 *.py[cod]
+private/

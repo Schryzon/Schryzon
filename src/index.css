@@ -1723,6 +1723,10 @@ a:hover {
 }
 
 /* High contrast white filters for specific dark icons */
+.skill-card[data-skill="Rust"] .skill-icon,
+.skill-card[data-skill="Express"] .skill-icon,
+.skill-card[data-skill="Next.js"] .skill-icon,
+.skill-card[data-skill="Prisma"] .skill-icon,
 .skill-card[data-skill="MinIO"] .skill-icon,
 .skill-card[data-skill="Flask"] .skill-icon,
 .skill-card[data-skill="Vercel"] .skill-icon,

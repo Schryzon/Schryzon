@@ -129,7 +129,7 @@ class Og_Image_Generator:
 
         # Real factual highlights (zero fabricated metrics)
         draw.text((76, 384), "Informatics Engineering '24, Universitas Mataram", font=font_body, fill=PALETTE["text_primary"])
-        draw.text((76, 426), "Python · C/C++ · Java · TypeScript · Docker · GCP", font=font_mono_sm, fill=PALETTE["text_secondary"])
+        draw.text((76, 426), "Python · Rust · C/C++ · Java · TS · Docker · GCP", font=font_mono_sm, fill=PALETTE["text_secondary"])
 
         # Canonical URL footer line
         draw.text((76, 514), "schryzon.github.io/Schryzon", font=font_mono_md, fill=PALETTE["accent"])

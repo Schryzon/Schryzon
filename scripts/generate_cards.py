@@ -21,6 +21,8 @@ PINNED_REPOS = [
     {"owner": "Schryzon", "repo": "NetTracer", "filename": "pin-nettracer.svg", "show_owner": False},
     {"owner": "Schryzon", "repo": "3Dex", "filename": "pin-3dex.svg", "show_owner": False},
     {"owner": "Schryzon", "repo": "pktforge", "filename": "pin-pktforge.svg", "show_owner": False},
+    {"owner": "Schryzon", "repo": "Rapid-Screenshot", "filename": "pin-rapid-screenshot.svg", "show_owner": False},
+    {"owner": "Schryzon", "repo": "Basara-2-Heroes-Boss-Mod", "filename": "pin-basara2-boss-mod.svg", "show_owner": False},
 ]
 
 ERROR_PATTERNS = [

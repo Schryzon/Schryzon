@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useCallback } from 'react'
 import { Save, LogOut, User, Code2, FolderGit2, Briefcase, Trophy, Award, Target, Sparkles, BookOpen, AtSign } from 'lucide-react'
 import type { SiteContent } from '../types/content'
 import AdminLogin from '../admin/Login'
@@ -81,7 +81,7 @@ export default function Admin() {
     const [save_status, set_save_status] = useState<'idle' | 'saving' | 'success' | 'error'>('idle')
     const [save_message, set_save_message] = useState('')
 
-    const handle_login = (token: string) => set_pat(token)
+    const handle_login = useCallback((token: string) => set_pat(token), [])
 
     const handle_logout = () => {
         sessionStorage.removeItem(SESSION_KEY)
@@ -99,9 +99,9 @@ export default function Admin() {
             set_save_status('success')
             set_save_message('Saved. Deploy will complete in ~30s.')
             setTimeout(() => set_save_status('idle'), 5000)
-        } catch (err: any) {
+        } catch (err: unknown) {
             set_save_status('error')
-            set_save_message(err.message || 'Unknown error')
+            set_save_message(err instanceof Error ? err.message : 'Unknown error')
         }
     }
 

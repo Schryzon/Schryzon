@@ -25,19 +25,48 @@ const LANG_COLORS: Record<string, string> = {
     Python: '#3572A5',
     TypeScript: '#3178C6',
     JavaScript: '#F1E05A',
+    C: '#555555',
     'C++': '#F34B7D',
     Java: '#B07219',
     Rust: '#DEA584',
     Go: '#00ADD8',
+    'Jupyter Notebook': '#DA5B0B',
     HTML: '#E34C26',
     CSS: '#563D7C',
     Shell: '#89E051',
 }
 
+const DEFAULT_PUBLIC_REPO_COUNT = 46
+
 export default function Projects({ featured }: ProjectsProps) {
     const [repos, set_repos] = useState<GitHubRepo[]>([])
     const [loading, set_loading] = useState(true)
+    const [public_repo_count, set_public_repo_count] = useState<number>(DEFAULT_PUBLIC_REPO_COUNT)
     const [modal_image, set_modal_image] = useState<{ title: string; url: string } | null>(null)
+
+    useEffect(() => {
+        if (!modal_image) return
+        const handle_keydown = (event: KeyboardEvent) => {
+            if (event.key === 'Escape') {
+                set_modal_image(null)
+            }
+        }
+        window.addEventListener('keydown', handle_keydown)
+        return () => window.removeEventListener('keydown', handle_keydown)
+    }, [modal_image])
+
+    useEffect(() => {
+        fetch('https://api.github.com/users/Schryzon', {
+            headers: { Accept: 'application/vnd.github+json' },
+        })
+            .then(r => (r.ok ? r.json() : null))
+            .then(data => {
+                if (typeof data?.public_repos === 'number' && data.public_repos > 0) {
+                    set_public_repo_count(data.public_repos)
+                }
+            })
+            .catch(() => null)
+    }, [])
 
     useEffect(() => {
         Promise.all(
@@ -103,13 +132,16 @@ export default function Projects({ featured }: ProjectsProps) {
     const [search_query, set_search_query] = useState('')
     const [selected_tag, set_selected_tag] = useState<string | null>(null)
 
+    const find_featured = (repo_name: string) =>
+        featured.find(f => f.repo === repo_name || f.repo.endsWith(`/${repo_name}`))
+
     const get_description = (repo_name: string, api_desc: string | null) => {
-        const override = featured.find(f => f.repo === repo_name)?.description_override
+        const override = find_featured(repo_name)?.description_override
         return override || api_desc || 'No description available.'
     }
 
     const get_tags = (repo_name: string, lang: string | null, topics: string[]) => {
-        const override_tags = featured.find(f => f.repo === repo_name)?.tags || []
+        const override_tags = find_featured(repo_name)?.tags || []
         return override_tags.length > 0 ? override_tags : [...topics, lang].filter(Boolean) as string[]
     }
 
@@ -118,7 +150,7 @@ export default function Projects({ featured }: ProjectsProps) {
         new Set(
             repos.flatMap(repo => get_tags(repo.name, repo.language, repo.topics))
         )
-    ).slice(0, 9)
+    ).slice(0, 10)
 
     const filtered_repos = repos.filter(repo => {
         const query = search_query.toLowerCase().trim()
@@ -334,7 +366,7 @@ export default function Projects({ featured }: ProjectsProps) {
                             className="btn btn-outline"
                         >
                             <SiGithub size={16} />
-                            View all 28 repositories
+                            View all {public_repo_count} repositories
                         </a>
                     </div>
                 </ScrollReveal>

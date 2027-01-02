@@ -37,7 +37,7 @@ export default function AdminLogin({ on_success }: LoginProps) {
         if (stored_auth === 'true' && stored_pat) {
             on_success(stored_pat)
         }
-    }, [])
+    }, [on_success])
 
     const handle_login = async (e: React.FormEvent) => {
         e.preventDefault()
